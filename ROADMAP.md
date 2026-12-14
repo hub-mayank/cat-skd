@@ -14,7 +14,7 @@ maintainer.
 
 ## Minggu 2 — Mesin ujian
 
-- [ ] Paket contoh 30 soal orisinal
+- [x] Paket contoh 30 soal orisinal
 - [ ] Mulai sesi, pengacakan soal/pilihan, dan snapshot sesi
 - [ ] Timer berdasarkan tenggat server
 - [ ] Navigasi soal, autosave, dan tanda ragu-ragu

@@ -94,4 +94,16 @@ describe("validateQuestionPack", () => {
       expect(countBySubtest(result.value)).toEqual({ TWK: 1, TIU: 1, TKP: 1 });
     }
   });
+
+  it("memvalidasi paket contoh 30 soal orisinal", () => {
+    const raw = readFileSync(new URL("../examples/question-pack.sample.json", import.meta.url), {
+      encoding: "utf8",
+    });
+    const result = validateQuestionPack(JSON.parse(raw));
+    expect(result.ok).toBe(true);
+    if (result.ok) {
+      expect(result.value).toHaveLength(30);
+      expect(countBySubtest(result.value)).toEqual({ TWK: 10, TIU: 10, TKP: 10 });
+    }
+  });
 });

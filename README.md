@@ -51,9 +51,12 @@ Perintah itu menjalankan lint, typecheck, test, dan build.
 
 ## Format soal
 
-Format soal terbuka dan divalidasi sebelum dipakai. Contoh paket berisi satu
+Format soal terbuka dan divalidasi sebelum dipakai. Contoh format berisi satu
 soal TWK, TIU, dan TKP tersedia di
-[`examples/question-pack.example.json`](examples/question-pack.example.json).
+[`examples/question-pack.example.json`](examples/question-pack.example.json),
+sedangkan paket contoh 30 soal orisinal (10 TWK, 10 TIU, 10 TKP) lengkap
+dengan pembahasan tersedia di
+[`examples/question-pack.sample.json`](examples/question-pack.sample.json).
 Penjelasan field dan aturan validasinya ada di
 [`docs/QUESTION_FORMAT.md`](docs/QUESTION_FORMAT.md).
 

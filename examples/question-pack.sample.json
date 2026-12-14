@@ -1,0 +1,404 @@
+[
+  {
+    "answerIndex": 0,
+    "difficulty": "easy",
+    "explanation": "Sila pertama, Ketuhanan Yang Maha Esa, menjadi dasar sikap saling menghormati dan toleransi antarumat beragama.",
+    "id": "twk-pancasila-001",
+    "options": ["Pertama", "Kedua", "Ketiga", "Keempat", "Kelima"],
+    "question": "Sila Pancasila yang menjadi dasar pengembangan sikap saling menghormati antarumat beragama adalah sila...",
+    "subtest": "TWK",
+    "topic": "Pancasila"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medium",
+    "explanation": "Pembagian bantuan yang adil sesuai kebutuhan mencerminkan sila kelima, Keadilan Sosial bagi Seluruh Rakyat Indonesia.",
+    "id": "twk-pancasila-002",
+    "options": ["Keempat", "Kelima", "Pertama", "Kedua", "Ketiga"],
+    "question": "Seorang kepala desa membagi bantuan pangan berdasarkan data warga yang paling membutuhkan, bukan berdasarkan kedekatan pribadi. Tindakan tersebut terutama mencerminkan sila...",
+    "subtest": "TWK",
+    "topic": "Pancasila"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medium",
+    "explanation": "Pasal 33 ayat (2) UUD 1945 menyatakan cabang produksi penting yang menguasai hajat hidup orang banyak dikuasai oleh negara.",
+    "id": "twk-uud-001",
+    "options": ["Investor asing", "Perusahaan swasta", "Negara", "Pemerintah daerah", "Koperasi"],
+    "question": "Menurut UUD 1945, cabang-cabang produksi yang penting bagi negara dan menguasai hajat hidup orang banyak dikuasai oleh...",
+    "subtest": "TWK",
+    "topic": "UUD 1945"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medium",
+    "explanation": "Pengujian undang-undang terhadap UUD 1945 merupakan kewenangan Mahkamah Konstitusi menurut Pasal 24C UUD 1945.",
+    "id": "twk-uud-002",
+    "options": [
+      "Badan Pemeriksa Keuangan",
+      "Mahkamah Agung",
+      "Komisi Yudisial",
+      "Mahkamah Konstitusi",
+      "Dewan Perwakilan Rakyat"
+    ],
+    "question": "Lembaga negara yang berwenang menguji undang-undang terhadap UUD 1945 adalah...",
+    "subtest": "TWK",
+    "topic": "UUD 1945"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "easy",
+    "explanation": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu, menggambarkan persatuan dalam keberagaman Indonesia.",
+    "id": "twk-nkri-001",
+    "options": [
+      "Satu bahasa untuk semua daerah",
+      "Kesatuan tanpa perbedaan budaya",
+      "Setiap daerah berdiri sendiri",
+      "Persamaan asal-usul seluruh bangsa",
+      "Berbeda-beda tetapi tetap satu jua"
+    ],
+    "question": "Semboyan Bhinneka Tunggal Ika mengandung makna...",
+    "subtest": "TWK",
+    "topic": "NKRI"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "easy",
+    "explanation": "Proklamasi Kemerdekaan Indonesia dibacakan Soekarno pada 17 Agustus 1945 di Jakarta.",
+    "id": "twk-sejarah-001",
+    "options": [
+      "17 Agustus 1945",
+      "18 Agustus 1945",
+      "10 November 1945",
+      "20 Mei 1908",
+      "1 Juni 1945"
+    ],
+    "question": "Teks Proklamasi Kemerdekaan Indonesia dibacakan pada tanggal...",
+    "subtest": "TWK",
+    "topic": "Sejarah Nasional"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medium",
+    "explanation": "Sumpah Pemuda diikrarkan pada Kongres Pemuda II tanggal 28 Oktober 1928.",
+    "id": "twk-sejarah-002",
+    "options": ["1926", "1928", "1945", "1955", "1908"],
+    "question": "Sumpah Pemuda yang menegaskan satu tanah air, satu bangsa, dan satu bahasa diikrarkan pada tahun...",
+    "subtest": "TWK",
+    "topic": "Sejarah Nasional"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "medium",
+    "explanation": "Menjaga data negara dan menaati aturan merupakan wujud bela negara sesuai profesi dan lingkungan kerja.",
+    "id": "twk-bela-negara-001",
+    "options": [
+      "Menyebarkan informasi tanpa memeriksa kebenarannya",
+      "Menggunakan fasilitas kantor untuk kepentingan pribadi",
+      "Menjaga kerahasiaan data negara dan bekerja sesuai aturan",
+      "Mengabaikan prosedur demi menyelesaikan pekerjaan lebih cepat",
+      "Menolak bekerja sama dengan rekan dari daerah lain"
+    ],
+    "question": "Berikut ini yang merupakan contoh bela negara di lingkungan kerja adalah...",
+    "subtest": "TWK",
+    "topic": "Bela Negara"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medium",
+    "explanation": "Hadiah yang berkaitan dengan jabatan dan pelayanan harus ditolak; permohonan diproses adil sesuai prosedur yang berlaku.",
+    "id": "twk-integritas-001",
+    "options": [
+      "Menerima setelah izin diterbitkan",
+      "Menerima karena nilainya kecil",
+      "Menerima lalu membaginya dengan rekan kerja",
+      "Menolak dan memproses permohonan sesuai prosedur",
+      "Meminta hadiah diganti dengan uang tunai"
+    ],
+    "question": "Seorang pegawai ditawari hadiah oleh pihak yang sedang mengajukan izin agar prosesnya dipercepat. Sikap yang paling tepat adalah...",
+    "subtest": "TWK",
+    "topic": "Integritas"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "easy",
+    "explanation": "Pasal 36 UUD 1945 menyatakan bahasa negara ialah bahasa Indonesia.",
+    "id": "twk-bahasa-001",
+    "options": ["Pasal 37", "Pasal 28", "Pasal 31", "Pasal 32", "Pasal 36"],
+    "question": "Kedudukan bahasa Indonesia sebagai bahasa negara ditegaskan dalam UUD 1945 Pasal...",
+    "subtest": "TWK",
+    "topic": "Bahasa Indonesia"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "easy",
+    "explanation": "3x = 20 - 5 = 15, sehingga x = 5.",
+    "id": "tiu-numerik-001",
+    "options": ["5", "6", "7", "3", "4"],
+    "question": "Jika 3x + 5 = 20, berapakah nilai x?",
+    "subtest": "TIU",
+    "topic": "Numerik"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "medium",
+    "explanation": "Selisihnya bertambah 4, 6, 8, 10, lalu 12, sehingga bilangan berikutnya 30 + 12 = 42.",
+    "id": "tiu-deret-001",
+    "options": ["40", "42", "44", "48", "36"],
+    "question": "Bilangan berikutnya dari deret 2, 6, 12, 20, 30, ... adalah...",
+    "subtest": "TIU",
+    "topic": "Deret Angka"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "easy",
+    "explanation": "Diskonnya 25% x Rp80.000,00 = Rp20.000,00, sehingga harga bayar Rp80.000,00 - Rp20.000,00 = Rp60.000,00.",
+    "id": "tiu-persen-001",
+    "options": ["Rp75.000,00", "Rp55.000,00", "Rp60.000,00", "Rp65.000,00", "Rp70.000,00"],
+    "question": "Harga sebuah buku Rp80.000,00 mendapat diskon 25%. Harga yang harus dibayar adalah...",
+    "subtest": "TIU",
+    "topic": "Numerik"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medium",
+    "explanation": "Total bagian 3 + 5 = 8. Uang Budi = 5/8 x Rp160.000,00 = Rp100.000,00.",
+    "id": "tiu-perbandingan-001",
+    "options": ["Rp60.000,00", "Rp80.000,00", "Rp90.000,00", "Rp100.000,00", "Rp120.000,00"],
+    "question": "Perbandingan uang Ani dan Budi adalah 3 : 5. Jika jumlah uang mereka Rp160.000,00, uang Budi adalah...",
+    "subtest": "TIU",
+    "topic": "Numerik"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "easy",
+    "explanation": "Kecepatan = jarak : waktu = 180 : 3 = 60 km/jam.",
+    "id": "tiu-kecepatan-001",
+    "options": ["70 km/jam", "90 km/jam", "40 km/jam", "50 km/jam", "60 km/jam"],
+    "question": "Sebuah kendaraan menempuh jarak 180 km dalam waktu 3 jam dengan kecepatan tetap. Kecepatannya adalah...",
+    "subtest": "TIU",
+    "topic": "Numerik"
+  },
+  {
+    "answerIndex": 0,
+    "difficulty": "medium",
+    "explanation": "Karena semua yang lulus pelatihan mendapat sertifikat dan Rina lulus pelatihan, Rina pasti mendapat sertifikat.",
+    "id": "tiu-logika-001",
+    "options": [
+      "Rina mendapat sertifikat",
+      "Rina belum tentu pegawai",
+      "Semua penerima sertifikat bernama Rina",
+      "Rina tidak mendapat sertifikat",
+      "Rina mungkin mendapat sertifikat"
+    ],
+    "question": "Semua pegawai yang lulus pelatihan mendapat sertifikat. Rina adalah pegawai yang lulus pelatihan. Kesimpulan yang tepat adalah...",
+    "subtest": "TIU",
+    "topic": "Logika"
+  },
+  {
+    "answerIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Dengan modus tollens: jika hujan maka lapangan basah; lapangan tidak basah, jadi tidak hujan.",
+    "id": "tiu-logika-002",
+    "options": [
+      "Hari ini pasti cerah sepanjang hari",
+      "Hari ini tidak hujan",
+      "Lapangan akan basah besok",
+      "Hujan tidak pernah membuat lapangan basah",
+      "Tidak ada kesimpulan yang dapat ditarik"
+    ],
+    "question": "Jika hari ini hujan, lapangan basah. Lapangan tidak basah. Kesimpulan yang sah adalah...",
+    "subtest": "TIU",
+    "topic": "Logika"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "easy",
+    "explanation": "Api menimbulkan panas, sedangkan es menimbulkan dingin; hubungannya adalah sumber dan sifat yang ditimbulkan.",
+    "id": "tiu-verbal-001",
+    "options": ["Salju yang mencair", "Air", "Es", "Angin", "Malam"],
+    "question": "Panas : Api = Dingin : ...",
+    "subtest": "TIU",
+    "topic": "Verbal"
+  },
+  {
+    "answerIndex": 3,
+    "difficulty": "medium",
+    "explanation": "Cermat berarti teliti dan penuh perhatian dalam memeriksa atau mengerjakan sesuatu.",
+    "id": "tiu-verbal-002",
+    "options": ["Luas", "Sederhana", "Cepat", "Teliti", "Berani"],
+    "question": "Kata yang paling dekat maknanya dengan kata 'cermat' adalah...",
+    "subtest": "TIU",
+    "topic": "Verbal"
+  },
+  {
+    "answerIndex": 4,
+    "difficulty": "medium",
+    "explanation": "Total kelereng 10, kelereng merah 4, sehingga peluangnya 4/10 = 2/5.",
+    "id": "tiu-peluang-001",
+    "options": ["3/5", "2/3", "4/6", "1/10", "2/5"],
+    "question": "Sebuah kantong berisi 4 kelereng merah dan 6 kelereng biru. Peluang mengambil satu kelereng merah adalah...",
+    "subtest": "TIU",
+    "topic": "Numerik"
+  },
+  {
+    "difficulty": "medium",
+    "explanation": "Pelayanan yang baik memberi penjelasan yang jelas, sopan, dan membantu warga memahami cara melengkapi berkas.",
+    "id": "tkp-pelayanan-001",
+    "options": [
+      "Menjelaskan kekurangan berkas dan cara melengkapinya",
+      "Meminta warga kembali tanpa penjelasan",
+      "Mengabaikan warga tersebut",
+      "Menerima berkas tanpa memeriksa kelengkapannya",
+      "Menyuruh warga bertanya kepada orang lain"
+    ],
+    "question": "Seorang warga datang untuk mengurus layanan, tetapi berkasnya belum lengkap. Apa tindakan Anda?",
+    "subtest": "TKP",
+    "topic": "Pelayanan Publik",
+    "weights": [5, 2, 1, 3, 4]
+  },
+  {
+    "difficulty": "medium",
+    "explanation": "Membantu warga menemukan loket dan nomor antrean yang benar adalah pelayanan yang ramah sekaligus tetap tertib aturan.",
+    "id": "tkp-pelayanan-002",
+    "options": [
+      "Membiarkannya karena bukan tugas Anda",
+      "Mengarahkannya ke loket yang benar dan memastikan ia mendapat nomor antrean",
+      "Menyuruhnya pulang dan datang besok",
+      "Memintanya bertanya kepada warga lain",
+      "Mendahulukannya tanpa mengikuti aturan antrean prioritas"
+    ],
+    "question": "Antrean layanan sangat panjang dan seorang warga lanjut usia tampak kebingungan mencari loket yang benar. Tindakan Anda adalah...",
+    "subtest": "TKP",
+    "topic": "Pelayanan Publik",
+    "weights": [1, 5, 2, 3, 4]
+  },
+  {
+    "difficulty": "medium",
+    "explanation": "Profesionalisme berarti berani mengakui kesalahan, melaporkannya, dan segera memperbaikinya secara transparan.",
+    "id": "tkp-profesionalisme-001",
+    "options": [
+      "Diam saja berharap tidak ada yang menyadari",
+      "Menyalahkan rekan yang membantu menyusun laporan",
+      "Segera memberi tahu atasan dan mengirim perbaikan",
+      "Mengubah laporan tanpa memberi tahu siapa pun",
+      "Menunggu sampai ada yang menegur"
+    ],
+    "question": "Anda menemukan kesalahan pada laporan yang sudah Anda kirim ke atasan. Tindakan yang paling tepat adalah...",
+    "subtest": "TKP",
+    "topic": "Profesionalisme",
+    "weights": [1, 2, 5, 4, 3]
+  },
+  {
+    "difficulty": "hard",
+    "explanation": "Mengatur prioritas dan mengomunikasikan beban kerja secara terbuka menjaga kualitas hasil dan kepercayaan atasan.",
+    "id": "tkp-profesionalisme-002",
+    "options": [
+      "Bekerja tanpa memberi kabar perkembangan apa pun",
+      "Menyerahkan seluruh pekerjaan kepada rekan",
+      "Mengerjakan yang paling mudah dan mengabaikan sisanya",
+      "Memprioritaskan berdasarkan urgensi, mengomunikasikan beban kerja, dan meminta arahan bila perlu",
+      "Menolak semua permintaan baru"
+    ],
+    "question": "Tenggat pekerjaan Anda bersamaan dengan permintaan mendadak dari atasan. Cara terbaik mengatasinya adalah...",
+    "subtest": "TKP",
+    "topic": "Profesionalisme",
+    "weights": [3, 4, 2, 5, 1]
+  },
+  {
+    "difficulty": "medium",
+    "explanation": "Menindaklanjuti melalui narahubung resmi membangun jejaring kerja dan mempercepat penyelesaian tanpa melanggar aturan.",
+    "id": "tkp-jejaring-001",
+    "options": [
+      "Mengambil data dari sumber tidak resmi",
+      "Membatalkan pekerjaan yang membutuhkan data itu",
+      "Meminta warga mencarikan datanya",
+      "Menunggu tanpa tindak lanjut",
+      "Menghubungi narahubung instansi tersebut secara sopan untuk menindaklanjuti"
+    ],
+    "question": "Unit Anda membutuhkan data dari instansi lain, tetapi permintaan resmi belum dibalas. Langkah yang paling baik adalah...",
+    "subtest": "TKP",
+    "topic": "Jejaring Kerja",
+    "weights": [1, 3, 4, 2, 5]
+  },
+  {
+    "difficulty": "medium",
+    "explanation": "Menghormati perbedaan budaya dan membuka perkenalan mencerminkan sikap toleran dalam keberagaman.",
+    "id": "tkp-sosial-budaya-001",
+    "options": [
+      "Menghormati perbedaannya dan berkenalan secara terbuka",
+      "Menjadikan perbedaannya bahan candaan",
+      "Hanya berbicara bila ada urusan pekerjaan",
+      "Menghindarinya agar tidak salah bicara",
+      "Memaksanya mengikuti kebiasaan Anda"
+    ],
+    "question": "Rekan kerja baru Anda berasal dari daerah dengan adat dan kebiasaan yang berbeda. Sikap Anda adalah...",
+    "subtest": "TKP",
+    "topic": "Sosial Budaya",
+    "weights": [5, 3, 4, 2, 1]
+  },
+  {
+    "difficulty": "medium",
+    "explanation": "Beradaptasi dan mempelajari teknologi baru menunjukkan kesiapan menghadapi perubahan dalam pelayanan.",
+    "id": "tkp-teknologi-001",
+    "options": [
+      "Tetap memakai cara lama karena sudah terbiasa",
+      "Mempelajari aplikasi tersebut dan menggunakannya sesuai panduan",
+      "Meminta rekan mengerjakan bagian Anda selamanya",
+      "Menggunakan aplikasi hanya saat diawasi",
+      "Mengeluh tanpa mencoba mempelajarinya"
+    ],
+    "question": "Kantor Anda menerapkan aplikasi baru untuk pencatatan layanan. Tindakan Anda adalah...",
+    "subtest": "TKP",
+    "topic": "Teknologi Informasi",
+    "weights": [2, 5, 3, 1, 4]
+  },
+  {
+    "difficulty": "hard",
+    "explanation": "Pesan yang meminta kata sandi patut dicurigai sebagai phishing; verifikasi lewat kanal resmi dan laporkan demi keamanan bersama.",
+    "id": "tkp-teknologi-002",
+    "options": [
+      "Mengklik tautan dan mengisi kata sandi",
+      "Meneruskan pesan ke semua rekan agar mereka juga mengisi",
+      "Tidak mengklik, lalu memverifikasi melalui kanal resmi dan melaporkannya",
+      "Membalas pesan menanyakan maksudnya",
+      "Mengabaikannya tanpa memberi tahu siapa pun"
+    ],
+    "question": "Anda menerima pesan berisi tautan yang mengaku dari instansi Anda dan meminta kata sandi akun kerja. Tindakan yang tepat adalah...",
+    "subtest": "TKP",
+    "topic": "Teknologi Informasi",
+    "weights": [1, 2, 5, 3, 4]
+  },
+  {
+    "difficulty": "medium",
+    "explanation": "Menolak menyebarkan kebencian, mengingatkan dengan sopan, dan melaporkan bila perlu menjaga persatuan dan keamanan lingkungan kerja.",
+    "id": "tkp-antiradikalisme-001",
+    "options": [
+      "Keluar grup tanpa memberi tahu siapa pun",
+      "Ikut menyebarkannya",
+      "Diam dan membiarkannya",
+      "Tidak ikut menyebar, mengingatkan dengan sopan, dan melaporkan bila berlanjut",
+      "Membalas dengan kebencian yang sama"
+    ],
+    "question": "Di grup percakapan kantor, seseorang menyebarkan ajakan yang mengarah pada kebencian terhadap kelompok tertentu. Sikap Anda adalah...",
+    "subtest": "TKP",
+    "topic": "Anti-Radikalisme",
+    "weights": [4, 1, 3, 5, 2]
+  },
+  {
+    "difficulty": "easy",
+    "explanation": "Menyampaikan pendapat secara terbuka lalu mendukung keputusan bersama menunjukkan kerja sama yang sehat.",
+    "id": "tkp-kerja-sama-001",
+    "options": [
+      "Diam dan tidak ikut mengerjakan",
+      "Mengajak anggota lain melawan keputusan tim",
+      "Pulang lebih awal",
+      "Memaksakan pendapat sendiri",
+      "Menyampaikan pendapat dengan alasan, lalu mendukung keputusan tim"
+    ],
+    "question": "Dalam tim, pendapat Anda berbeda dengan mayoritas anggota saat menentukan cara menyelesaikan tugas. Sikap yang paling baik adalah...",
+    "subtest": "TKP",
+    "topic": "Jejaring Kerja",
+    "weights": [3, 1, 4, 2, 5]
+  }
+]

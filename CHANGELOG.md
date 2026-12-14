@@ -15,4 +15,6 @@ mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 - Skema format soal terbuka dan validator paket soal.
 - Logika penilaian TWK, TIU, dan TKP beserta passing grade yang dapat diubah.
 - Contoh paket soal dan pengujian otomatis.
+- Paket contoh 30 soal orisinal (10 TWK, 10 TIU, 10 TKP) lengkap dengan
+  pembahasan, teruji validator paket soal.
 - CI GitHub Actions untuk lint, typecheck, test, dan build.
