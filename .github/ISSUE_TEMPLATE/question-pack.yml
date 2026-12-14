@@ -1,0 +1,31 @@
+name: Usulan soal contoh
+description: Usulkan soal contoh orisinal untuk paket publik
+labels: [question-pack]
+body:
+  - type: dropdown
+    id: subtest
+    attributes:
+      label: Subtes
+      options: [TWK, TIU, TKP]
+    validations:
+      required: true
+  - type: input
+    id: topic
+    attributes:
+      label: Topik
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Soal, pilihan, kunci/bobot, dan pembahasan
+      description: Tulis lengkap mengikuti docs/QUESTION_FORMAT.md.
+    validations:
+      required: true
+  - type: checkboxes
+    id: originality
+    attributes:
+      label: Pernyataan orisinalitas
+      options:
+        - label: Soal ini karya saya sendiri atau saya berhak melisensikannya dengan CC BY 4.0
+          required: true

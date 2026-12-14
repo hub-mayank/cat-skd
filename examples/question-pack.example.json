@@ -1,0 +1,38 @@
+[
+  {
+    "answerIndex": 0,
+    "difficulty": "easy",
+    "explanation": "Sila pertama, Ketuhanan Yang Maha Esa, menjadi dasar sikap saling menghormati dan toleransi antarumat beragama.",
+    "id": "twk-pancasila-001",
+    "options": ["Pertama", "Kedua", "Ketiga", "Keempat", "Kelima"],
+    "question": "Sila Pancasila yang menjadi dasar pengembangan sikap saling menghormati antarumat beragama adalah sila...",
+    "subtest": "TWK",
+    "topic": "Pancasila"
+  },
+  {
+    "answerIndex": 2,
+    "difficulty": "easy",
+    "explanation": "3x = 20 - 5 = 15, sehingga x = 5.",
+    "id": "tiu-numerik-001",
+    "options": ["3", "4", "5", "6", "7"],
+    "question": "Jika 3x + 5 = 20, berapakah nilai x?",
+    "subtest": "TIU",
+    "topic": "Numerik"
+  },
+  {
+    "difficulty": "medium",
+    "explanation": "Pelayanan yang baik memberi penjelasan yang jelas, sopan, dan membantu warga memahami cara melengkapi berkas.",
+    "id": "tkp-pelayanan-001",
+    "options": [
+      "Menjelaskan kekurangan berkas dan cara melengkapinya",
+      "Meminta warga kembali tanpa penjelasan",
+      "Mengabaikan warga tersebut",
+      "Menerima berkas tanpa memeriksa kelengkapannya",
+      "Menyuruh warga bertanya kepada orang lain"
+    ],
+    "question": "Seorang warga datang untuk mengurus layanan, tetapi berkasnya belum lengkap. Apa tindakan Anda?",
+    "subtest": "TKP",
+    "topic": "Pelayanan Publik",
+    "weights": [5, 2, 1, 3, 4]
+  }
+]
