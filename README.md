@@ -77,6 +77,30 @@ pengelola ke instalasinya sendiri tetap milik pengelola tersebut.
 
 ---
 
-_English summary: CAT SKD is an open-source, self-hosted simulator for
-Indonesia's CPNS basic competency test (TWK, TIU, and TKP), with an open
-question format and configurable scoring rules._
+## English summary
+
+CAT SKD is an independent, self-hosted practice simulator for Indonesia's
+civil-service basic competency exam (SKD). It is unaffiliated with BKN or
+any government agency.
+
+The default practice session lasts 100 minutes across 110 questions:
+30 civic knowledge (TWK), 35 general aptitude (TIU), and 45 personal
+characteristics (TKP). Correct TWK and TIU answers earn five points;
+incorrect or blank answers earn zero. TKP answers earn one to five points
+depending on the selected option, or zero if left blank. Passing thresholds
+are configurable; refer to the current official rules for the actual exam.
+
+For local development, use Node.js 22 or later:
+
+```bash
+npm install
+npm run dev
+```
+
+The web app runs at <http://localhost:5173>. Run `npm run check` for lint,
+type checking, tests, and a production build. See the
+[contribution guide](CONTRIBUTING.md) and [question format](docs/QUESTION_FORMAT.md)
+for more details.
+
+Code is [MIT-licensed](LICENSE). The included sample questions use
+[CC BY 4.0](LICENSE-QUESTIONS.md).
